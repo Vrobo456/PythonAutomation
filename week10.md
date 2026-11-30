@@ -1,6 +1,6 @@
 # Week 10
 
-- Project number 1
+- Project number 1  
 
 # Step 1  
 <img width="688" height="228" alt="image" src="https://github.com/user-attachments/assets/0ea298ae-078d-4cb3-85da-7113d2dd4502" />  
