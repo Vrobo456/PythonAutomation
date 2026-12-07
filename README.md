@@ -12,6 +12,7 @@
 |[08](./week08.md/) | Case-insensitive and sub() method|
 |[09](./week09.md/) | Verbose mode and multiple 2nd arguments in re.compile()|
 |[10](./week10.md/) | Project number 1
+|[11](./week11.md/) | Humre module|
 
 
 # My resources
