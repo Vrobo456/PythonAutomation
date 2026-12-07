@@ -2,7 +2,7 @@
 
  - Human-readable regex
 
-# Humre module  
+#Humre module  
 <img width="722" height="126" alt="image" src="https://github.com/user-attachments/assets/d6ed2ade-c568-41f0-8cea-cb884e31e0a2" />    
 <img width="439" height="23" alt="image" src="https://github.com/user-attachments/assets/ad43d494-c320-406e-a750-c36ab335a7fd" />    
 
