@@ -9,6 +9,7 @@
  - in the book there is a lot of theory around this instead of code snips    
  - Humre is sort of an extension of the re module, it makes it a lot more readable by replacing some characters (\d, ., *, \s, ...) with full names (PIPE, CARET, CLOSE_BRACE)      
  - I've got some reference tables form the book:    
-<img width="592" height="951" alt="image" src="https://github.com/user-attachments/assets/cd28541c-258e-441e-a639-98bc5c6045c0" />    
+<img width="592" height="951" alt="image" src="https://github.com/user-attachments/assets/cd28541c-258e-441e-a639-98bc5c6045c0" />
+
 - Humre also has functions that combine common function pairs    
 <img width="713" height="676" alt="image" src="https://github.com/user-attachments/assets/8100f8e2-d31b-4fb6-8256-0f032a8ef2ba" />    
